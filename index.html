@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sitio web de pre-entrega para una productora de seguros con información de productos, reseñas y formulario de contacto.">
+  <title>MR Seguros | Productora de Seguros</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header id="inicio" class="hero">
+    <nav class="navbar">
+      <h1 class="logo">MR Seguros</h1>
+      <ul class="nav-list">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#resenas">Reseñas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero-content">
+      <div class="hero-text">
+        <p class="tag">Asesoramiento personalizado</p>
+        <h2>Protegé lo que más te importa con coberturas a medida</h2>
+        <p>Te acompañamos para elegir el seguro ideal para tu auto, moto, hogar o comercio, con atención clara, cercana y profesional.</p>
+        <a class="btn" href="#contacto">Solicitar cotización</a>
+      </div>
+
+      <div class="hero-image-box">
+        <img src="img/asesor-seguros.png" alt="Escena realista de asesoramiento en seguros con casa, auto, familia y escudo de protección.">
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="productos" class="section">
+      <h2>Productos</h2>
+      <p class="section-text">Elegí el seguro que necesitás y recibí una propuesta pensada para vos.</p>
+
+      <div class="cards-container">
+        <article class="card">
+          <h3>Seguro de Auto</h3>
+          <p>Coberturas contra terceros, terceros completo y todo riesgo para circular con tranquilidad.</p>
+        </article>
+        <article class="card">
+          <h3>Seguro de Moto</h3>
+          <p>Opciones accesibles para proteger tu moto y contar con respaldo ante imprevistos.</p>
+        </article>
+        <article class="card">
+          <h3>Seguro de Hogar</h3>
+          <p>Protección para tu vivienda frente a incendio, robo y responsabilidad civil.</p>
+        </article>
+        <article class="card">
+          <h3>Seguro de Comercio</h3>
+          <p>Soluciones para locales, oficinas y emprendimientos con atención personalizada.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section multimedia">
+      <h2>Asesoramiento cercano y confiable</h2>
+      <p class="section-text">Este video local forma parte del proyecto y demuestra la integración de contenido multimedia sin depender de enlaces externos.</p>
+      <div class="video-wrapper">
+        <video controls preload="metadata" poster="img/video-poster.jpg">
+          <source src="media/asesoramiento-seguros.mp4" type="video/mp4">
+          Tu navegador no soporta la reproducción de video.
+        </video>
+      </div>
+    </section>
+
+    <section id="resenas" class="section reviews-section">
+      <h2>Reseñas</h2>
+      <div class="reviews-grid">
+        <article class="review">
+          <p>“Me ayudaron a comparar coberturas y encontré una opción acorde a mi presupuesto.”</p>
+          <strong>Cliente de auto</strong>
+        </article>
+        <article class="review">
+          <p>“La atención fue rápida y muy clara. Me explicaron cada detalle antes de contratar.”</p>
+          <strong>Cliente de hogar</strong>
+        </article>
+        <article class="review">
+          <p>“Recibí asesoramiento para mi comercio y pude asegurarme sin pagar de más.”</p>
+          <strong>Cliente comercial</strong>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" class="section contact-section">
+      <div class="contact-copy">
+        <h2>Contacto</h2>
+        <p>Completá el formulario y te responderemos a la brevedad para asesorarte según tu necesidad.</p>
+      </div>
+
+      <form action="https://formspree.io/f/xkoepwaj" method="POST" class="contact-form">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" placeholder="tuemail@ejemplo.com" required>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Contanos qué seguro necesitás" required></textarea>
+
+        <button type="submit">Enviar mensaje</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 MR Seguros | Productora de Seguros</p>
+    <p>Atención personalizada para auto, moto, hogar y comercio.</p>
+  </footer>
+</body>
+</html>
